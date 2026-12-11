@@ -104,4 +104,4 @@ TTSへの翻訳：
 - 制作者：鮫歯画エミン
 - GitHub：https://github.com/samehagaemin （Museのお部屋：https://github.com/samehagaemin/muse-room ）
 - X：https://x.com/papavtu （@papavtu）
-- YouTube：鮫歯画エミンの小さな海
+- YouTube：鮫歯画エミンの小さな海（https://www.youtube.com/@鮫歯画エミン）
